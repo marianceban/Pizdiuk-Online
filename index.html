@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pizdiuk Online</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database.js"></script>
+
+</head>
+<body>
+
+<h1>Pizdiuk Online</h1>
+
+<div>
+    <label>Enter your name:</label>
+    <input type="text" id="playerName" placeholder="Player1">
+    <button onclick="joinGame()">Join Game</button>
+</div>
+
+<div id="gameArea" style="display:none;">
+
+    <div id="status">Waiting for another player...</div>
+
+    <div id="tableArea">
+        <div>
+            <h3>Table Card</h3>
+            <div id="tableCard"></div>
+        </div>
+
+        <div>
+            <h3>Deck</h3>
+            <div id="deck" onclick="drawCard()">🂠</div>
+        </div>
+    </div>
+
+    <h3>Opponent Cards: <span id="opponentCount"></span></h3>
+
+    <h3>Your Hand</h3>
+    <div id="playerHand"></div>
+
+    <button onclick="restartGame()">Restart Game</button>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
